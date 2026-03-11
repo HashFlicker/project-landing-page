@@ -1,0 +1,143 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+html,body{
+    font-family: roboto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding:0;
+    margin:0;
+    border:0;
+}
+
+button{
+    cursor: pointer;
+    padding: 8px 16px;
+    border-radius: 8px;
+}
+
+button.signup{
+    background: royalblue;
+    border: 1px solid royalblue;
+    color: white;
+}
+
+a{
+    font-size: 18px;
+    color: #E5E7EB;
+    text-decoration: none;
+}
+
+.container{
+    padding-bottom: 120px;
+    padding-left: 10%;
+    padding-right: 10%;
+    padding-bottom: 120px;
+}
+
+div.hero{
+    background-color: #1f2937;
+
+}
+
+div.header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    padding-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+div.hero-container{
+    display: flex;
+    justify-content: center;
+    gap: 48px;
+    flex-wrap: wrap;
+    padding: 0;
+}
+
+.hero-description{
+    width: 500px;
+    min-width: 300px;
+}
+
+ul{
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    gap: 16px;
+    padding: 0;
+}
+
+h1{
+    font-size: 24px;
+    color: #f9faf8;
+}
+
+.hero-text{
+    font-size: 18px;
+    color: #E5E7EB;
+    width: 400;
+}
+
+.hero-title{
+    font-size: 48px;
+    color: #f9faf8;
+    font-weight: 900;
+    width: 400;
+    text-align:center;
+}
+
+.hero-img{
+    display: flex;
+    width: 560px;
+    min-width: 180px;
+
+}
+
+.information-text{
+    padding-left:20%;
+    padding-right:20%;
+
+}
+
+.information-title{
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+    font-size: 48px;
+    font-weight: 900;
+    color: #1F2937;
+    text-align: center;
+}
+
+.pictures{
+    background: white;
+    width: 120px;
+    height: 120px;
+    border: solid royalblue;
+    border-radius: 10px;
+    box-shadow: 2px 4px 16px rgba(0,0,0,.2);
+    display: flex;
+    gap: 16px;
+    padding: 16px
+}
+
+.info-img{
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    flex-wrap: wrap;
+}
+
+.img-description{
+    gap: 60px;
+    padding: 0;
+    justify-content: center;
+    text-align: center;
+}
+
+
+
