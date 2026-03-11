@@ -1,47 +1,59 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Project Landing Page</title>
     <link rel="stylesheet" href="style/style.css">
 </head>
+
 <body>
-    <div class="Header">
-        <div class="logo">Header Logo</div>
-        <ul>
-            <li>Header Link One</li>
-            <li>Header Link Two</li>
-            <li>Header Link Three</li>
-        </ul>
-    </div>
-
-    <div class="Hero">
-        <div class="hero-title">This website is awesome</div>
-        <div class="hero-text">This Website has some subtext that goes here under the main title. It's a smaller font and the color is lower contrast</div>
-        <button class="signup">Sign up</button>
-        <div class="img">
-            <img src="" alt="this is a place holder for an image"/>
+    <div class="hero container">
+        <div class="header">
+            <h1 class="logo">Header Logo</h1>
+            <ul class="hero-text">
+                <li><a href="#">Header Link One</a></li>
+                <li><a href="#">Header Link Two</a></li>
+                <li><a href="#">Header Link Three</a></li>
+            </ul>
         </div>
+
+        <div class="hero-container">
+            <div class="hero-description">
+                <div class="hero-title">This website is awesome</div>
+                <div class="hero-text">This Website has some subtext that goes here under the main title. It's a
+                    smaller
+                    font and the color is lower contrast</div>
+                <button class="signup">Sign up</button>
+            </div>
+
+
+            <img class="hero-img" src="img/image.jpg" alt="this is a place holder for an image" />
+
+        </div>
+
     </div>
 
-    <div class="information">
+    <div class="information container">
         <div class="information-title">Some random information</div>
-        <div class="pictures">
-            <img src="" alt="">
-            <img src="" alt="">
-            <img src="" alt="">
-            <img src="" alt="">
+        <div class="info-img">
+            <div class="pictures"><img src="" alt=""></div>
+            <div class="pictures"><img src="" alt=""></div>
+            <div class="pictures"><img src="" alt=""></div>
+            <div class="pictures"><img src="" alt=""></div>
         </div>
         <div class="information-text">
-            <div class="img-description">This is some subtext under an illustration or image</div>
-            <div class="img-description">This is some subtext under an illustration or image</div>
-            <div class="img-description">This is some subtext under an illustration or image</div>
-            <div class="img-description">This is some subtext under an illustration or image</div>
+            <ul class="img-description">
+                <li>This is some subtext under an illustration or image</li>
+                <li>This is some subtext under an illustration or image</li>
+                <li>This is some subtext under an illustration or image</li>
+                <li>This is some subtext under an illustration or image</li>
+            </ul>
         </div>
     </div>
 
-    <div class="quotes">
+    <div class="quotes container">
         <div class="text">
             This is an inspiring quote, or a testimonial from a customer.
             Maybe it's just filling up space, or maybe people will actually read it.
@@ -50,16 +62,17 @@
         <div>- Thor, God of Thunder</div>
     </div>
 
-    <div class="action">
-        <div class="container">
+    <div class="action container">
+        <div class="action-container">
             <div class="action-title">Call to action! It's time!</div>
             <div class="action-text">Sign up for our product by clicking that button right over there!</div>
-            <button>Sign up</button>
+            <button id="white-signup">Sign up</button>
         </div>
     </div>
 
-    <div class="footer">
+    <div class="footer container">
         Copyright © Mangbret 2026
     </div>
 </body>
+
 </html>
